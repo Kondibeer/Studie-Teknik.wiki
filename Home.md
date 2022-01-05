@@ -48,7 +48,7 @@ Brug musik hvis du ved det kan hjælpe med at berolige dig og holde fokus, men i
 Hold styr på dine ting.
 Filer du laver og gemmer på din computer, skal sættes i orden, så det altid er nemt at finde uden at skulle lede efter det i hele computeren.
 Husk der er lavet programmer til at hjælpe med have styr på dine filer og dokumenter.
-## Step 7
+# Step 7
 Skub dig selv ud af din komfortzone.
 Træn dig selv i at få gode arbejdes vaner.
 # Step 8
